@@ -20,6 +20,8 @@ BATCH_LIMIT=512
 
 Higher values can improve performance but may risk DNS rate limits.
 
+**Reminder:** *To prevent accidental rate limits, a minimum sleep period is enforced. This means that batches smaller than `256`, will have the same sleep period as a batch of `256`.
+
 ### 2. `CRON_HOUR`
 Determines the **hour (in 24h format)** at which daily batch checks run. This uses your server's local time.
 
