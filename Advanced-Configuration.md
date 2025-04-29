@@ -4,6 +4,7 @@ This guide covers advanced tuning options for StatusZERO. Use these to customize
 
 > ⚠️ **Warning:** Incorrect settings may result in DNS rate limiting or inaccurate results. Proceed with care.
 
+*You must restart the app after modifying the `.env`*
 ---
 
 ## 🔁 Batch Limit and Cron Hour
@@ -25,7 +26,7 @@ Higher values can improve performance but may risk DNS rate limits.
 ### 2. `CRON_HOUR`
 Determines the **hour (in 24h format)** at which daily batch checks run. This uses your server's local time.
 
-Example:
+Set it in your `.env` file:
 ```bash
 CRON_HOUR=3
 ```
