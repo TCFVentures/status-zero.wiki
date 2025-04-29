@@ -19,8 +19,8 @@ Optional:
 
 Clone the repo:
 ```bash
-git clone https://github.com/YOUR-ORG/StatusZERO.git
-cd StatusZERO
+git clone https://github.com/TCFVentures/status-zero.git
+cd status-zero
 ```
 
 Install dependencies:
